@@ -1,0 +1,140 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+  <title>8-Speed Transmission Design — Milan Stevanovic</title>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+  <link rel="stylesheet" href="assets/css/main.css" />
+  <noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+</head>
+<body class="is-preload">
+<div id="wrapper">
+
+  <section id="header">
+    <header>
+      <span class="image avatar"><img src="images/avatar.jpg" alt="" /></span>
+      <h1 id="logo"><a href="index.html">Milan Stevanovic</a></h1>
+      <p>Mechanical Engineering Student<br />University of Florida</p>
+    </header>
+    <nav id="nav">
+      <ul>
+        <li><a href="index.html#one">About</a></li>
+        <li><a href="index.html#two">Skills</a></li>
+        <li><a href="index.html#three">Projects</a></li>
+        <li><a href="index.html#four">Contact</a></li>
+      </ul>
+    </nav>
+    <footer>
+      <ul class="icons">
+        <li><a href="https://www.linkedin.com/in/milan-stevanovic-946974375/" class="icon brands fa-linkedin"><span class="label">LinkedIn</span></a></li>
+        <li><a href="https://github.com/milanstevanovic-me" class="icon brands fa-github"><span class="label">Github</span></a></li>
+        <li><a href="mailto:stevann.milan@gmail.com" class="icon solid fa-envelope"><span class="label">Email</span></a></li>
+      </ul>
+    </footer>
+  </section>
+
+  <div id="main">
+
+    <section id="one">
+      <div class="image main" data-position="center"><img src="images/trans_geartrain.png" alt="Planetary gearset and top-loader gear train" /></div>
+      <div class="container">
+        <header class="major">
+          <h2>8-Speed Transmission Design</h2>
+          <p>A planetary and top-loader gearbox for a rear-wheel-drive<br />Mini Cooper JCW concept.</p>
+        </header>
+        <p><a href="index.html#three">&larr; Back to Projects</a></p>
+        <p><strong>University of Florida</strong> | Mechanical Design 1 | Fall 2026<br />
+        <strong>Team:</strong> Milan Stevanovic, Brian Lin, Smit Gupta<br />
+        <strong>Tools:</strong> SolidWorks (CAD, Motion Study, Simulation), spreadsheet motion profile</p>
+      </div>
+    </section>
+
+    <section id="two">
+      <div class="container">
+        <h3>Overview</h3>
+        <p>Our goal was to take a 2.0 L turbocharged Mini Cooper JCW (280 lbf&middot;ft, 228 hp, 2,900 lb) from 0 to 100 mph in about 12 seconds. The original assignment called for twelve speeds; for this preliminary design we chose eight. Power flows from the engine through a planetary range section, a top-loader gearbox and a 2.00:1 final drive.</p>
+        <span class="image fit"><img src="images/trans_assembly.png" alt="SolidWorks assembly of the transmission and housing" /></span>
+        <p><em>SolidWorks assembly of the transmission and housing.</em></p>
+      </div>
+    </section>
+
+    <section id="three">
+      <div class="container">
+        <h3>Gear Train</h3>
+        <p>The planetary set (20-tooth sun, 28-tooth planets, 76-tooth ring) provides low (4.80), mid (3.80 magnitude, reversed) and high (0.79) ranges. The top-loader adds three compound ratios and direct drive. Every top-loader mesh pair totals 105 teeth, so all share one 6.5625 in center distance.</p>
+        <span class="image fit"><img src="images/trans_planetary.png" alt="Planetary gear section" /></span>
+        <p><em>Planetary gear section.</em></p>
+        <span class="image fit"><img src="images/trans_toploader.png" alt="Top-loader gear tooth counts" /></span>
+        <p><em>Top-loader gear tooth counts.</em></p>
+        <div class="table-wrapper">
+          <table>
+            <thead><tr><th>Gear</th><th>Planetary</th><th>Top-loader</th><th>Ratio</th><th>Target</th></tr></thead>
+            <tbody>
+              <tr><td>1</td><td>Low</td><td>A</td><td>9.65</td><td>9.60</td></tr>
+              <tr><td>2</td><td>Low</td><td>B</td><td>7.38</td><td>7.20</td></tr>
+              <tr><td>3</td><td>Mid</td><td>B</td><td>5.85</td><td>6.02</td></tr>
+              <tr><td>4</td><td>Low</td><td>Direct</td><td>4.80</td><td>4.51</td></tr>
+              <tr><td>5</td><td>Mid</td><td>Direct</td><td>3.80</td><td>3.84</td></tr>
+              <tr><td>6</td><td>Low</td><td>C</td><td>2.95</td><td>2.88</td></tr>
+              <tr><td>7</td><td>Mid</td><td>C</td><td>2.34</td><td>2.40</td></tr>
+              <tr><td>8</td><td>High</td><td>A</td><td>1.59</td><td>1.59</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="four">
+      <div class="container">
+        <h3>Analysis</h3>
+        <p>We modeled inertia, aerodynamic drag, rolling resistance and a 1% grade, then worked backward from wheel force to engine torque. We also drew countershaft free-body diagrams and ran static FEA on the shaft and the A356-T6 aluminum housing.</p>
+        <span class="image fit"><img src="images/trans_shaft_fea.png" alt="Countershaft von Mises stress in second gear" /></span>
+        <p><em>Countershaft von Mises stress in second gear, the worst case.</em></p>
+        <div class="table-wrapper">
+          <table>
+            <thead><tr><th>Part and load case</th><th>Peak stress</th><th>Static safety factor</th></tr></thead>
+            <tbody>
+              <tr><td>1.75 in AISI 4340 countershaft, gear 2</td><td>66.7 ksi</td><td>1.5</td></tr>
+              <tr><td>Housing, gear 2</td><td>1.5 ksi</td><td>14.4</td></tr>
+              <tr><td>Housing, gear 6</td><td>1.7 ksi</td><td>12.9</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <span class="image fit"><img src="images/trans_housing_fea.png" alt="Housing stress under second-gear bearing loads" /></span>
+        <p><em>Housing stress under second-gear bearing loads.</em></p>
+      </div>
+    </section>
+
+    <section id="five">
+      <div class="container">
+        <h3>Results and Next Steps</h3>
+        <p>The preliminary motion profile reaches 100 mph in about 16.2 seconds, short of the 12-second goal, and it assumes instant shifts and unlimited traction. It also asks for more than the engine&rsquo;s rated 228 hp in gears 5 to 7.</p>
+        <ul>
+          <li>Revise the ratios and shift timing to stay within the engine&rsquo;s power curve</li>
+          <li>Reselect the bearings: calculated countershaft reactions exceed the 2,400 lbf rating, and the 1 in bore does not fit the 1.75 in shaft</li>
+          <li>Complete the countershaft fatigue analysis for infinite life, including stress concentrations</li>
+          <li>Verify planetary engagement, forward rotation in the mid range, and ring-gear reaction loads</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="footer">
+      <div class="container">
+        <ul class="copyright">
+          <li>&copy; Milan Stevanovic</li><li>Design: <a href="http://html5up.net">HTML5 UP</a></li>
+        </ul>
+      </div>
+    </section>
+
+  </div>
+</div>
+
+<script src="assets/js/jquery.min.js"></script>
+<script src="assets/js/jquery.scrollex.min.js"></script>
+<script src="assets/js/jquery.scrolly.min.js"></script>
+<script src="assets/js/browser.min.js"></script>
+<script src="assets/js/breakpoints.min.js"></script>
+<script src="assets/js/util.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
