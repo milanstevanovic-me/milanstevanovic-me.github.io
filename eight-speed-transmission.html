@@ -47,7 +47,7 @@
         <strong>Team:</strong> Milan Stevanovic, Brian Lin, Smit Gupta<br />
         <strong>Skills:</strong> SolidWorks CAD, Motion Study, FEA, gear train design, motion profiling</p>
         <ul>
-          <li>8 forward ratios from 9.65 to 1.59</li>
+          <li>8 speed ratios from 9.65 to 1.59</li>
           <li>Static FEA of the countershaft and cast aluminum housing</li>
           <li>Minimum static safety factor of 1.5 (countershaft) and 12.9 (housing)</li>
         </ul>
@@ -78,17 +78,32 @@
         <p>To get eight speeds, we paired a three-range planetary set (20-tooth sun, 28-tooth planets, 76-tooth ring) with a top-loader gearbox offering three compound ratios and direct drive.</p>
         <span class="image fit"><img src="images/Picture2.png" alt="Planetary gear section" /></span>
         <p><em>Planetary gear section.</em></p>
-        <p>In the top-loader, every mesh pair totals 105 teeth, so all selections share one 6.5625 in center distance. The final ratios run from 9.65 in first gear to 1.59 in eighth.</p>
+        <p>The top-loader uses a diametral pitch of 8 teeth/in and a 1 in face width. Every mesh pair totals 105 teeth, so all selections share one 6.5625 in center distance.</p>
         <span class="image fit"><img src="images/Picture8.png" alt="Top-loader gear tooth counts" /></span>
         <p><em>Top-loader gear tooth counts.</em></p>
+        <div class="table-wrapper">
+          <table>
+            <thead><tr><th>Gear</th><th>Planetary</th><th>Top-loader</th><th>Ratio</th><th>Target</th></tr></thead>
+            <tbody>
+              <tr><td>1</td><td>Low</td><td>A</td><td>9.65</td><td>9.60</td></tr>
+              <tr><td>2</td><td>Low</td><td>B</td><td>7.38</td><td>7.20</td></tr>
+              <tr><td>3</td><td>Mid</td><td>B</td><td>5.85</td><td>6.02</td></tr>
+              <tr><td>4</td><td>Low</td><td>Direct</td><td>4.80</td><td>4.51</td></tr>
+              <tr><td>5</td><td>Mid</td><td>Direct</td><td>3.80</td><td>3.84</td></tr>
+              <tr><td>6</td><td>Low</td><td>C</td><td>2.95</td><td>2.88</td></tr>
+              <tr><td>7</td><td>Mid</td><td>C</td><td>2.34</td><td>2.40</td></tr>
+              <tr><td>8</td><td>High</td><td>A</td><td>1.59</td><td>1.59</td></tr>
+            </tbody>
+          </table>
+        </div>
       </div>
     </section>
 
     <section id="four">
       <div class="container">
         <h3>Analysis</h3>
-        <p>With the layout set, we tested whether it would perform and hold up. We modeled drag, rolling resistance, road grade and inertia to find the required engine torque, then used free-body diagrams and static FEA to evaluate the loaded parts.</p>
-        <p>The analysis led us to increase the countershaft diameter from a preliminary 1 in to 1.75 in, using AISI 4340 steel.</p>
+        <p>With the layout set, we tested whether it would perform and hold up. We modeled drag, rolling resistance, road grade and inertia to find the required engine torque, and ran a friction-free SolidWorks Motion Study to check the gear relationships.</p>
+        <p>We selected 1 in bore sealed deep-groove ball bearings for the preliminary layout and A356-T6 cast aluminum for the housing. We then used free-body diagrams and static FEA to evaluate the loaded parts, modeling a 1.75 in AISI 4340 countershaft.</p>
         <span class="image fit"><img src="images/Picture6.png" alt="Countershaft von Mises stress in first gear" /></span>
         <p><em>Countershaft von Mises stress in first gear.</em></p>
         <span class="image fit"><img src="images/Picture7.png" alt="Housing displacement under sixth-gear bearing loads" /></span>
@@ -99,9 +114,9 @@
     <section id="five">
       <div class="container">
         <h3>Results and Lessons Learned</h3>
-        <p>Second gear proved most demanding for the countershaft, with a static safety factor of 1.5. The housing had much more margin, with a minimum of 12.9 in the cases we studied.</p>
-        <p>Our preliminary model reached 100 mph in about 16.2 seconds, short of the 12-second target, and asked for more than the engine&rsquo;s rated power in gears 5 to 7. That showed us that gear ratios and shift timing have to be designed around the engine&rsquo;s power curve, not just its torque rating.</p>
-        <p>Next, we would revise the shift schedule, reselect the bearings for the calculated loads and larger shaft, complete the countershaft fatigue analysis and verify the planetary loads.</p>
+        <p>Required engine torque stayed below the 280 lbf&middot;ft rating throughout the motion profile. Second gear proved most demanding for the countershaft, with a static safety factor of 1.5. The housing had a minimum of 12.9 in the two preliminary cases we studied.</p>
+        <p>Our model estimated 100 mph in about 16.2 seconds from a 3.8 mph rolling start, assuming instant shifts and no traction limit. That missed the 12-second target, and gears 5 to 7 asked for more than the engine&rsquo;s rated power. It showed us that ratios and shift timing have to be designed around engine power, not just torque.</p>
+        <p>Next, we would revise the shift schedule, reselect the bearings for the calculated loads and larger shaft, complete the countershaft fatigue analysis and verify planetary engagement, rotation direction and reaction loads.</p>
       </div>
     </section>
 
