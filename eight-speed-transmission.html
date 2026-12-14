@@ -40,20 +40,25 @@
       <div class="container">
         <header class="major">
           <h2>8-Speed Transmission Design</h2>
-          <p>A planetary and top-loader gearbox for a rear-wheel-drive<br />Mini Cooper JCW concept.</p>
+          <p>A planetary and top-loader gearbox for a<br />rear-wheel-drive Mini Cooper JCW concept.</p>
         </header>
         <p><a href="index.html#three">&larr; Back to Projects</a></p>
         <p><strong>University of Florida</strong> | Mechanical Design 1 | Fall 2026<br />
         <strong>Team:</strong> Milan Stevanovic, Brian Lin, Smit Gupta<br />
-        <strong>Tools:</strong> SolidWorks (CAD, Motion Study, Simulation), spreadsheet motion profile</p>
+        <strong>Skills:</strong> Gear train design, SolidWorks CAD, Motion Study, FEA, free-body diagrams</p>
+        <ul>
+          <li>8 forward ratios from 9.65 to 1.59</li>
+          <li>Static FEA of the countershaft and cast aluminum housing</li>
+          <li>Minimum static safety factor of 1.5 (countershaft) and 12.9 (housing)</li>
+        </ul>
+        <p><a href="documents/annotated-FinalReport.pdf" target="_blank" class="button">View Full Report (PDF)</a></p>
       </div>
     </section>
 
     <section id="two">
       <div class="container">
-        <p><a href="documents/annotated-FinalReport.pdf" target="_blank" class="button">View Full Report (PDF)</a></p>
-        <h3>Overview</h3>
-        <p>Our goal was to take a 2.0 L turbocharged Mini Cooper JCW (280 lbf&middot;ft, 228 hp, 2,900 lb) from 0 to 100 mph in about 12 seconds. The original assignment called for twelve speeds; for this preliminary design we chose eight. Power flows from the engine through a planetary range section, a top-loader gearbox and a 2.00:1 final drive.</p>
+        <h3>Situation</h3>
+        <p>Our design course called for a multi-speed transmission for a 2.0 L turbocharged Mini Cooper JCW (280 lbf&middot;ft, 228 hp, 2,900 lb). The original assignment specified twelve speeds, and our team scoped the preliminary design to eight.</p>
         <span class="image fit"><img src="images/Picture1.png" alt="SolidWorks assembly of the transmission and housing" /></span>
         <p><em>SolidWorks assembly of the transmission and housing.</em></p>
       </div>
@@ -61,46 +66,28 @@
 
     <section id="three">
       <div class="container">
-        <h3>Gear Train</h3>
-        <p>The planetary set (20-tooth sun, 28-tooth planets, 76-tooth ring) provides low (4.80), mid (3.80 magnitude, reversed) and high (0.79) ranges. The top-loader adds three compound ratios and direct drive. Every top-loader mesh pair totals 105 teeth, so all share one 6.5625 in center distance.</p>
-        <span class="image fit"><img src="images/Picture2.png" alt="Planetary gear section" /></span>
-        <p><em>Planetary gear section.</em></p>
-        <span class="image fit"><img src="images/Picture8.png" alt="Top-loader gear tooth counts" /></span>
-        <p><em>Top-loader gear tooth counts.</em></p>
-        <div class="table-wrapper">
-          <table>
-            <thead><tr><th>Gear</th><th>Planetary</th><th>Top-loader</th><th>Ratio</th><th>Target</th></tr></thead>
-            <tbody>
-              <tr><td>1</td><td>Low</td><td>A</td><td>9.65</td><td>9.60</td></tr>
-              <tr><td>2</td><td>Low</td><td>B</td><td>7.38</td><td>7.20</td></tr>
-              <tr><td>3</td><td>Mid</td><td>B</td><td>5.85</td><td>6.02</td></tr>
-              <tr><td>4</td><td>Low</td><td>Direct</td><td>4.80</td><td>4.51</td></tr>
-              <tr><td>5</td><td>Mid</td><td>Direct</td><td>3.80</td><td>3.84</td></tr>
-              <tr><td>6</td><td>Low</td><td>C</td><td>2.95</td><td>2.88</td></tr>
-              <tr><td>7</td><td>Mid</td><td>C</td><td>2.34</td><td>2.40</td></tr>
-              <tr><td>8</td><td>High</td><td>A</td><td>1.59</td><td>1.59</td></tr>
-            </tbody>
-          </table>
-        </div>
+        <h3>Task</h3>
+        <p>Design a transmission that could take the car from 0 to 100 mph in about 12 seconds, with appropriately sized gears, shafts, bearings and housing. The countershaft also had to be designed for infinite fatigue life.</p>
       </div>
     </section>
 
     <section id="four">
       <div class="container">
-        <h3>Analysis</h3>
-        <p>We modeled inertia, aerodynamic drag, rolling resistance and a 1% grade, then worked backward from wheel force to engine torque. We also drew countershaft free-body diagrams and ran static FEA on the shaft and the A356-T6 aluminum housing.</p>
+        <h3>Action</h3>
+        <h4>Designed the gear train</h4>
+        <p>We combined a three-range planetary set (20-tooth sun, 28-tooth planets, 76-tooth ring) with a top-loader offering three compound ratios and direct drive. Each top-loader mesh pair totals 105 teeth, giving a common 6.5625 in center distance.</p>
+        <span class="image fit"><img src="images/Picture2.png" alt="Planetary gear section" /></span>
+        <p><em>Planetary gear section.</em></p>
+        <span class="image fit"><img src="images/Picture8.png" alt="Top-loader gear tooth counts" /></span>
+        <p><em>Top-loader gear tooth counts.</em></p>
+
+        <h4>Modeled vehicle performance</h4>
+        <p>We built a motion profile including inertia, aerodynamic drag, rolling resistance and a 1% grade, then worked backward from wheel force to required engine torque.</p>
+
+        <h4>Analyzed and refined the structure</h4>
+        <p>We modeled the assembly in SolidWorks, checked gear relationships with a friction-free Motion Study, drew countershaft free-body diagrams and ran static FEA. We increased the countershaft diameter from a preliminary 1 in to 1.75 in (AISI 4340 steel).</p>
         <span class="image fit"><img src="images/Picture6.png" alt="Countershaft von Mises stress in first gear" /></span>
-        <p><em>Countershaft von Mises stress in first gear. Second gear was the worst case (table below).</em></p>
-        <div class="table-wrapper">
-          <table>
-            <thead><tr><th>Part and load case</th><th>Peak stress</th><th>Static safety factor</th></tr></thead>
-            <tbody>
-              <tr><td>1.75 in AISI 4340 countershaft, gear 2</td><td>66.7 ksi</td><td>1.5</td></tr>
-              <tr><td>Housing, gear 2</td><td>1.5 ksi</td><td>14.4</td></tr>
-              <tr><td>Housing, gear 6</td><td>1.7 ksi</td><td>12.9</td></tr>
-            </tbody>
-          </table>
-        </div>
+        <p><em>Countershaft von Mises stress in first gear.</em></p>
         <span class="image fit"><img src="images/Picture7.png" alt="Housing displacement under sixth-gear bearing loads" /></span>
         <p><em>Housing displacement under sixth-gear bearing loads.</em></p>
       </div>
@@ -108,13 +95,25 @@
 
     <section id="five">
       <div class="container">
-        <h3>Results and Next Steps</h3>
-        <p>The preliminary motion profile reaches 100 mph in about 16.2 seconds, short of the 12-second goal, and it assumes instant shifts and unlimited traction. It also asks for more than the engine&rsquo;s rated 228 hp in gears 5 to 7.</p>
+        <h3>Result</h3>
+        <p>We delivered a preliminary eight-speed design with seven of eight ratios within 3% of their targets.</p>
+        <div class="table-wrapper">
+          <table>
+            <thead><tr><th>Part and load case</th><th>Peak stress</th><th>Static safety factor</th></tr></thead>
+            <tbody>
+              <tr><td>Countershaft, gear 2</td><td>66.7 ksi</td><td>1.5</td></tr>
+              <tr><td>Housing, gear 2</td><td>1.5 ksi</td><td>14.4</td></tr>
+              <tr><td>Housing, gear 6</td><td>1.7 ksi</td><td>12.9</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>The motion profile reached 100 mph in about 16.2 seconds, short of the 12-second target, and exceeded the engine&rsquo;s rated power in gears 5 to 7.</p>
+        <h4>Next steps</h4>
         <ul>
-          <li>Revise the ratios and shift timing to stay within the engine&rsquo;s power curve</li>
-          <li>Reselect the bearings: calculated countershaft reactions exceed the 2,400 lbf rating, and the 1 in bore does not fit the 1.75 in shaft</li>
-          <li>Complete the countershaft fatigue analysis for infinite life, including stress concentrations</li>
-          <li>Verify planetary engagement, forward rotation in the mid range, and ring-gear reaction loads</li>
+          <li>Revise ratios and shift timing to stay within the engine&rsquo;s power curve</li>
+          <li>Reselect bearings to suit the calculated loads and 1.75 in shaft</li>
+          <li>Complete the countershaft fatigue analysis, including stress concentrations</li>
+          <li>Verify planetary engagement and ring-gear reaction loads</li>
         </ul>
       </div>
     </section>
