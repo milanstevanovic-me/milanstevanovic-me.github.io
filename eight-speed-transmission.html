@@ -45,7 +45,7 @@
         <p><a href="index.html#three">&larr; Back to Projects</a></p>
         <p><strong>University of Florida</strong> | Mechanical Design 1 | Fall 2026<br />
         <strong>Team:</strong> Milan Stevanovic, Brian Lin, Smit Gupta<br />
-        <strong>Skills:</strong> Gear train design, SolidWorks CAD, Motion Study, FEA, free-body diagrams</p>
+        <strong>Skills:</strong> SolidWorks CAD, Motion Study, FEA, gear train design, motion profiling</p>
         <ul>
           <li>8 forward ratios from 9.65 to 1.59</li>
           <li>Static FEA of the countershaft and cast aluminum housing</li>
@@ -57,8 +57,16 @@
 
     <section id="two">
       <div class="container">
-        <h3>Situation</h3>
-        <p>Our design course called for a multi-speed transmission for a 2.0 L turbocharged Mini Cooper JCW (280 lbf&middot;ft, 228 hp, 2,900 lb). The original assignment specified twelve speeds, and our team scoped the preliminary design to eight.</p>
+        <h3>The Challenge</h3>
+        <p>How do you get a 2,900 lb Mini Cooper JCW with 228 hp from 0 to 100 mph in about 12 seconds? For our Mechanical Design 1 project, we set out to design a rear-wheel-drive transmission concept to do it, including gears, shafts, bearings and housing. The assignment specified twelve speeds, and we scoped our preliminary design to eight.</p>
+        <h4>My Role</h4>
+        <p>I worked with my two teammates across the whole project, from start to finish. My work included:</p>
+        <ul>
+          <li>Modeling the transmission in SolidWorks</li>
+          <li>Running the Motion Study to check gear relationships and operation</li>
+          <li>Performing static FEA on the countershaft and housing</li>
+          <li>Building the motion profile to evaluate acceleration and required engine torque</li>
+        </ul>
         <span class="image fit"><img src="images/Picture1.png" alt="SolidWorks assembly of the transmission and housing" /></span>
         <p><em>SolidWorks assembly of the transmission and housing.</em></p>
       </div>
@@ -66,26 +74,21 @@
 
     <section id="three">
       <div class="container">
-        <h3>Task</h3>
-        <p>Design a transmission that could take the car from 0 to 100 mph in about 12 seconds, with appropriately sized gears, shafts, bearings and housing. The countershaft also had to be designed for infinite fatigue life.</p>
+        <h3>Design Approach</h3>
+        <p>To get eight speeds, we paired a three-range planetary set (20-tooth sun, 28-tooth planets, 76-tooth ring) with a top-loader gearbox offering three compound ratios and direct drive.</p>
+        <span class="image fit"><img src="images/Picture2.png" alt="Planetary gear section" /></span>
+        <p><em>Planetary gear section.</em></p>
+        <p>In the top-loader, every mesh pair totals 105 teeth, so all selections share one 6.5625 in center distance. The final ratios run from 9.65 in first gear to 1.59 in eighth.</p>
+        <span class="image fit"><img src="images/Picture8.png" alt="Top-loader gear tooth counts" /></span>
+        <p><em>Top-loader gear tooth counts.</em></p>
       </div>
     </section>
 
     <section id="four">
       <div class="container">
-        <h3>Action</h3>
-        <h4>Designed the gear train</h4>
-        <p>We combined a three-range planetary set (20-tooth sun, 28-tooth planets, 76-tooth ring) with a top-loader offering three compound ratios and direct drive. Each top-loader mesh pair totals 105 teeth, giving a common 6.5625 in center distance.</p>
-        <span class="image fit"><img src="images/Picture2.png" alt="Planetary gear section" /></span>
-        <p><em>Planetary gear section.</em></p>
-        <span class="image fit"><img src="images/Picture8.png" alt="Top-loader gear tooth counts" /></span>
-        <p><em>Top-loader gear tooth counts.</em></p>
-
-        <h4>Modeled vehicle performance</h4>
-        <p>We built a motion profile including inertia, aerodynamic drag, rolling resistance and a 1% grade, then worked backward from wheel force to required engine torque.</p>
-
-        <h4>Analyzed and refined the structure</h4>
-        <p>We modeled the assembly in SolidWorks, checked gear relationships with a friction-free Motion Study, drew countershaft free-body diagrams and ran static FEA. We increased the countershaft diameter from a preliminary 1 in to 1.75 in (AISI 4340 steel).</p>
+        <h3>Analysis</h3>
+        <p>With the layout set, we tested whether it would perform and hold up. We modeled drag, rolling resistance, road grade and inertia to find the required engine torque, then used free-body diagrams and static FEA to evaluate the loaded parts.</p>
+        <p>The analysis led us to increase the countershaft diameter from a preliminary 1 in to 1.75 in, using AISI 4340 steel.</p>
         <span class="image fit"><img src="images/Picture6.png" alt="Countershaft von Mises stress in first gear" /></span>
         <p><em>Countershaft von Mises stress in first gear.</em></p>
         <span class="image fit"><img src="images/Picture7.png" alt="Housing displacement under sixth-gear bearing loads" /></span>
@@ -95,26 +98,10 @@
 
     <section id="five">
       <div class="container">
-        <h3>Result</h3>
-        <p>We delivered a preliminary eight-speed design with seven of eight ratios within 3% of their targets.</p>
-        <div class="table-wrapper">
-          <table>
-            <thead><tr><th>Part and load case</th><th>Peak stress</th><th>Static safety factor</th></tr></thead>
-            <tbody>
-              <tr><td>Countershaft, gear 2</td><td>66.7 ksi</td><td>1.5</td></tr>
-              <tr><td>Housing, gear 2</td><td>1.5 ksi</td><td>14.4</td></tr>
-              <tr><td>Housing, gear 6</td><td>1.7 ksi</td><td>12.9</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <p>The motion profile reached 100 mph in about 16.2 seconds, short of the 12-second target, and exceeded the engine&rsquo;s rated power in gears 5 to 7.</p>
-        <h4>Next steps</h4>
-        <ul>
-          <li>Revise ratios and shift timing to stay within the engine&rsquo;s power curve</li>
-          <li>Reselect bearings to suit the calculated loads and 1.75 in shaft</li>
-          <li>Complete the countershaft fatigue analysis, including stress concentrations</li>
-          <li>Verify planetary engagement and ring-gear reaction loads</li>
-        </ul>
+        <h3>Results and Lessons Learned</h3>
+        <p>Second gear proved most demanding for the countershaft, with a static safety factor of 1.5. The housing had much more margin, with a minimum of 12.9 in the cases we studied.</p>
+        <p>Our preliminary model reached 100 mph in about 16.2 seconds, short of the 12-second target, and asked for more than the engine&rsquo;s rated power in gears 5 to 7. That showed us that gear ratios and shift timing have to be designed around the engine&rsquo;s power curve, not just its torque rating.</p>
+        <p>Next, we would revise the shift schedule, reselect the bearings for the calculated loads and larger shaft, complete the countershaft fatigue analysis and verify the planetary loads.</p>
       </div>
     </section>
 
