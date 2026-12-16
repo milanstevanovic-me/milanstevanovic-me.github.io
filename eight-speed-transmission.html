@@ -40,83 +40,137 @@
       <div class="container">
         <header class="major">
           <h2>8-Speed Transmission Design</h2>
-          <p>A planetary and top-loader gearbox for a<br />rear-wheel-drive Mini Cooper JCW concept.</p>
+          <p>Design and analysis of a planetary and top-loader gearbox for a<br />rear-wheel-drive Mini Cooper JCW concept.</p>
         </header>
         <p><a href="index.html#three">&larr; Back to Projects</a></p>
         <p><strong>University of Florida</strong> | Mechanical Design 1 | Fall 2026<br />
         <strong>Team:</strong> Milan Stevanovic, Brian Lin, Smit Gupta<br />
-        <strong>Skills:</strong> SolidWorks CAD, Motion Study, FEA, gear train design, motion profiling</p>
+        <strong>Skills:</strong> SolidWorks CAD, Motion Study, Finite Element Analysis (FEA), Gear Train Design, Shaft Design, Engineering Analysis</p>
         <ul>
-          <li>8 speed ratios from 9.65 to 1.59</li>
-          <li>Static FEA of the countershaft and cast aluminum housing</li>
-          <li>Minimum static safety factor of 1.5 (countershaft) and 12.9 (housing)</li>
+          <li>Developed an eight-speed transmission with calculated ratios ranging from 9.65:1 to 1.59:1.</li>
+          <li>Designed and modeled an integrated planetary gearset and top-loader gearbox.</li>
+          <li>Performed static FEA on the countershaft and A356-T6 aluminum transmission housing.</li>
+          <li>Evaluated vehicle acceleration, drivetrain torque requirements, and power demands.</li>
         </ul>
-        <p><a href="documents/annotated-FinalReport.pdf" target="_blank" class="button">View Full Report (PDF)</a></p>
+        <p><a href="documents/annotated-FinalReport.pdf" target="_blank" class="button">View Full Engineering Report (PDF)</a></p>
       </div>
     </section>
 
     <section id="two">
       <div class="container">
         <h3>The Challenge</h3>
-        <p>How do you get a 2,900 lb Mini Cooper JCW with 228 hp from 0 to 100 mph in about 12 seconds? For our Mechanical Design 1 project, we set out to design a rear-wheel-drive transmission concept to do it, including gears, shafts, bearings and housing. The assignment specified twelve speeds, and we scoped our preliminary design to eight.</p>
+        <p>How do you design a transmission capable of delivering the torque and rotational speed needed to accelerate a 2,900 lb Mini Cooper JCW from 0 to 100 mph in approximately 12 seconds?</p>
+        <p>For our Mechanical Design 1 project, my team developed a preliminary eight-speed transmission concept for a rear-wheel-drive Mini Cooper JCW equipped with a 228 hp turbocharged engine producing 280 lb-ft of peak torque.</p>
+        <p>The original assignment specified a twelve-speed transmission. We developed an eight-speed configuration consisting of a planetary gearset, a top-loader gearbox, and a supporting transmission housing.</p>
+        <p>The design required us to consider gear ratios, shaft loading, bearing selection, material properties, structural integrity, and overall vehicle performance.</p>
+
         <h4>My Role</h4>
-        <p>I worked with my two teammates across the whole project, from start to finish. My work included:</p>
+        <p>I worked alongside two teammates throughout the design process. My contributions included:</p>
         <ul>
-          <li>Modeling the transmission in SolidWorks</li>
-          <li>Running the Motion Study to check gear relationships and operation</li>
-          <li>Performing static FEA on the countershaft and housing</li>
-          <li>Building the motion profile to evaluate acceleration and required engine torque</li>
+          <li>Modeling the transmission components and integrated assembly in SolidWorks.</li>
+          <li>Developing the gear configurations and evaluating the resulting transmission ratios.</li>
+          <li>Conducting a friction-free SolidWorks Motion Study to verify gear relationships and operating configurations.</li>
+          <li>Performing static FEA on the countershaft and transmission housing.</li>
+          <li>Developing the vehicle motion profile to evaluate acceleration, engine torque requirements, and power demands.</li>
         </ul>
         <span class="image fit"><img src="images/Picture1.png" alt="SolidWorks assembly of the transmission and housing" /></span>
-        <p><em>SolidWorks assembly of the transmission and housing.</em></p>
+        <p><em>Complete SolidWorks assembly showing the integrated planetary gearset, top-loader gearbox, shafts, and supporting housing.</em></p>
       </div>
     </section>
 
     <section id="three">
       <div class="container">
         <h3>Design Approach</h3>
-        <p>To get eight speeds, we paired a three-range planetary set (20-tooth sun, 28-tooth planets, 76-tooth ring) with a top-loader gearbox offering three compound ratios and direct drive.</p>
+
+        <h4>1. Planetary Gearset</h4>
+        <p>To achieve multiple operating ranges, we developed a planetary gearset consisting of a 20-tooth sun gear, two 28-tooth planet gears, and a 76-tooth internal ring gear.</p>
+        <p>The gear geometry was established using the planetary gear relationship:</p>
+        <p style="text-align:center;"><strong>N<sub>R</sub> = N<sub>S</sub> + 2N<sub>P</sub></strong><br />
+        <strong>76 = 20 + 2(28)</strong></p>
+        <p>The planetary assembly provided three operating configurations through different combinations of rotating and stationary gear members, producing ratios of 4.80, -3.80, and 0.7917.</p>
         <span class="image fit"><img src="images/Picture2.png" alt="Planetary gear section" /></span>
-        <p><em>Planetary gear section.</em></p>
-        <p>The top-loader uses a diametral pitch of 8 teeth/in and a 1 in face width. Every mesh pair totals 105 teeth, so all selections share one 6.5625 in center distance.</p>
-        <span class="image fit"><img src="images/Picture8.png" alt="Top-loader gear tooth counts" /></span>
-        <p><em>Top-loader gear tooth counts.</em></p>
+        <p><em>SolidWorks model of the planetary gear assembly.</em></p>
+
+        <h4>2. Top-Loader Gearbox</h4>
+        <p>The second stage consisted of a top-loader-style gearbox incorporating an input shaft, countershaft, output shaft, and multiple selectable gear pairs.</p>
+        <p>One of the primary geometric constraints was maintaining a consistent shaft center distance across the different gear selections. We achieved this by selecting gear pairs with a combined tooth count of 105.</p>
+        <p>Using a diametral pitch of 8 teeth/in, this produced a common nominal center distance of 6.5625 inches.</p>
+        <p>The gearbox incorporated three compound gear selections and a direct-drive configuration, which were combined with the planetary operating ranges to produce eight overall transmission ratios.</p>
+        <span class="image fit"><img src="images/Picture8.png" alt="Top-loader gear tooth counts and arrangement" /></span>
+        <p><em>Gear tooth counts and arrangement of the top-loader gearbox.</em></p>
         <div class="table-wrapper">
           <table>
-            <thead><tr><th>Gear</th><th>Planetary</th><th>Top-loader</th><th>Ratio</th><th>Target</th></tr></thead>
+            <thead><tr><th>Gear</th><th>Planetary</th><th>Top-loader</th><th>Calculated Ratio</th></tr></thead>
             <tbody>
-              <tr><td>1</td><td>Low</td><td>A</td><td>9.65</td><td>9.60</td></tr>
-              <tr><td>2</td><td>Low</td><td>B</td><td>7.38</td><td>7.20</td></tr>
-              <tr><td>3</td><td>Mid</td><td>B</td><td>5.85</td><td>6.02</td></tr>
-              <tr><td>4</td><td>Low</td><td>Direct</td><td>4.80</td><td>4.51</td></tr>
-              <tr><td>5</td><td>Mid</td><td>Direct</td><td>3.80</td><td>3.84</td></tr>
-              <tr><td>6</td><td>Low</td><td>C</td><td>2.95</td><td>2.88</td></tr>
-              <tr><td>7</td><td>Mid</td><td>C</td><td>2.34</td><td>2.40</td></tr>
-              <tr><td>8</td><td>High</td><td>A</td><td>1.59</td><td>1.59</td></tr>
+              <tr><td>1</td><td>Low</td><td>A</td><td>9.65</td></tr>
+              <tr><td>2</td><td>Low</td><td>B</td><td>7.38</td></tr>
+              <tr><td>3</td><td>Mid</td><td>B</td><td>5.85</td></tr>
+              <tr><td>4</td><td>Low</td><td>Direct</td><td>4.80</td></tr>
+              <tr><td>5</td><td>Mid</td><td>Direct</td><td>3.80</td></tr>
+              <tr><td>6</td><td>Low</td><td>C</td><td>2.95</td></tr>
+              <tr><td>7</td><td>Mid</td><td>C</td><td>2.34</td></tr>
+              <tr><td>8</td><td>High</td><td>A</td><td>1.59</td></tr>
             </tbody>
           </table>
         </div>
+        <p>The resulting configuration provided substantial torque multiplication at lower speeds while progressively reducing the overall gear ratio as vehicle speed increased.</p>
       </div>
     </section>
 
     <section id="four">
       <div class="container">
-        <h3>Analysis</h3>
-        <p>With the layout set, we tested whether it would perform and hold up. We modeled drag, rolling resistance, road grade and inertia to find the required engine torque, and ran a friction-free SolidWorks Motion Study to check the gear relationships.</p>
-        <p>We selected 1 in bore sealed deep-groove ball bearings for the preliminary layout and A356-T6 cast aluminum for the housing. We then used free-body diagrams and static FEA to evaluate the loaded parts, modeling a 1.75 in AISI 4340 countershaft.</p>
+        <h3>Engineering Analysis</h3>
+
+        <h4>3. Vehicle Performance and Motion Study</h4>
+        <p>With the transmission configuration established, I developed a vehicle motion profile to evaluate its ability to meet the acceleration requirements.</p>
+        <p>The calculations accounted for vehicle inertia, aerodynamic drag, rolling resistance, road grade, drivetrain efficiency, and the selected transmission ratios.</p>
+        <p>A SolidWorks Motion Study was also used to examine gear relationships and the operation of the different configurations. The study used idealized, friction-free conditions to focus on the mechanical gear relationships.</p>
+        <p>The vehicle performance calculations included comparisons between required wheel torque, engine torque, and available engine power.</p>
+
+        <h4>4. Countershaft Design and FEA</h4>
+        <p>The countershaft was evaluated under the combined bending and torsional loads generated by the meshing gears.</p>
+        <p>Using free-body diagrams and static equilibrium, we determined bearing reactions and evaluated the resulting shaft loading under different gear selections.</p>
+        <p>A static FEA study was performed in SolidWorks Simulation using a 1.75-inch-diameter AISI 4340 steel countershaft. Multiple operating conditions were evaluated to identify the most demanding loading configuration.</p>
         <span class="image fit"><img src="images/Picture6.png" alt="Countershaft von Mises stress in first gear" /></span>
-        <p><em>Countershaft von Mises stress in first gear.</em></p>
+        <p><em>SolidWorks Simulation results showing the countershaft stress distribution under gear loading.</em></p>
+        <p>Gear 2 produced the highest simulated stress, approximately 66.7 ksi, with a minimum static factor of safety of approximately 1.5. This identified second gear as the most demanding of the analyzed countershaft operating conditions.</p>
+
+        <h4>5. Transmission Housing FEA</h4>
+        <p>The transmission housing was designed using A356-T6 cast aluminum to provide structural support for the gearbox shafts and bearings while maintaining alignment under operating loads.</p>
+        <p>I performed static FEA in SolidWorks Simulation to evaluate the housing under bearing reaction loads from two operating conditions.</p>
+        <p>The analysis focused on von Mises stress concentrations around the bearing openings and the resulting structural deformation.</p>
         <span class="image fit"><img src="images/Picture7.png" alt="Housing displacement under sixth-gear bearing loads" /></span>
-        <p><em>Housing displacement under sixth-gear bearing loads.</em></p>
+        <p><em>SolidWorks Simulation displacement results for the transmission housing under Gear 6 loading.</em></p>
+        <div class="table-wrapper">
+          <table>
+            <thead><tr><th>Operating Condition</th><th>Maximum Stress</th><th>Maximum Displacement</th></tr></thead>
+            <tbody>
+              <tr><td>Gear 2</td><td>1,526 psi</td><td>0.000255 in</td></tr>
+              <tr><td>Gear 6</td><td>1,703 psi</td><td>0.000286 in</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>The minimum calculated static factor of safety was approximately 12.9, indicating that the housing remained below its material yield strength under the modeled loading conditions.</p>
       </div>
     </section>
 
     <section id="five">
       <div class="container">
         <h3>Results and Lessons Learned</h3>
-        <p>Required engine torque stayed below the 280 lbf&middot;ft rating throughout the motion profile. Second gear proved most demanding for the countershaft, with a static safety factor of 1.5. The housing had a minimum of 12.9 in the two preliminary cases we studied.</p>
-        <p>Our model estimated 100 mph in about 16.2 seconds from a 3.8 mph rolling start, assuming instant shifts and no traction limit. That missed the 12-second target, and gears 5 to 7 asked for more than the engine&rsquo;s rated power. It showed us that ratios and shift timing have to be designed around engine power, not just torque.</p>
-        <p>Next, we would revise the shift schedule, reselect the bearings for the calculated loads and larger shaft, complete the countershaft fatigue analysis and verify planetary engagement, rotation direction and reaction loads.</p>
+        <p>The completed design produced an eight-speed transmission configuration with calculated ratios ranging from 9.65:1 to 1.59:1. Structural simulations indicated that the housing had substantial static strength under the evaluated loading conditions, while the countershaft's second-gear operating condition represented the most demanding simulated case.</p>
+        <p>The vehicle motion profile predicted that the vehicle would reach approximately 100 mph in 16.2 seconds, starting from an initial rolling speed of approximately 3.8 mph. This assumed instantaneous gear changes and did not account for traction limitations.</p>
+        <p>Although the design did not achieve the original 12-second acceleration target, the analysis identified opportunities for further improvement. In particular, some operating conditions exceeded the engine's rated horsepower, demonstrating that gear ratios and shift scheduling must be optimized around available engine power, not simply torque multiplication.</p>
+
+        <h4>Future Improvements</h4>
+        <p>Further development would focus on:</p>
+        <ul>
+          <li>Refining the gear ratios and shift schedule to better utilize the engine's available power.</li>
+          <li>Completing countershaft fatigue-life verification, including stress concentrations from keyways and geometric transitions.</li>
+          <li>Reselecting the bearings and verifying their fatigue life, since the calculated countershaft reactions exceed the 2,400 lbf rating of the bearing initially selected.</li>
+          <li>Refining the housing boundary conditions and including the complete planetary reaction loads.</li>
+          <li>Further evaluating planetary engagement, rotation direction, and gear-selection mechanisms.</li>
+        </ul>
+        <p>This project provided practical experience in designing an interconnected mechanical system and demonstrated the importance of combining CAD development, analytical calculations, and finite element analysis when evaluating mechanical design performance.</p>
       </div>
     </section>
 
